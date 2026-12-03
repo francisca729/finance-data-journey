@@ -16,7 +16,7 @@ Welcome to my finance and technology learning journey.
 - Day 2: Terminal basics
 - Day 3: Python REPL and VS Code shortcuts
 - Day 4: Git and GitHub
-
+- Day 5: Writing Python scripts and updating GitHub
 ## My Goal
 
-To develop practical programming, financial analysis, and data science skills through consistent learning and hands-on projects.s
+To develop practical programming, financial analysis, and data science skills through consistent learning and hands-on projects.
