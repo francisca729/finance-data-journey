@@ -20,3 +20,4 @@ Welcome to my finance and technology learning journey.
 ## My Goal
 
 To develop practical programming, financial analysis, and data science skills through consistent learning and hands-on projects.
+Day 6: Learning Git status, log and commit.
